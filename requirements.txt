@@ -1,0 +1,2 @@
+pocketoptionapi-async
+flask
